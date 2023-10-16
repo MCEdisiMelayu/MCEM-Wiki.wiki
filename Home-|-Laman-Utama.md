@@ -1,6 +1,6 @@
-# The official Wiki for everything Minecraft: Edisi Melayu
+**The official Wiki for everything Minecraft: Edisi Melayu**
 
-#### `This wiki is still in development`
+`This wiki is still in development`
 
-### **Packs List**
+**Packs List**
 * [JawiCraft Language Pack](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-%7C-Pek-Bahasa-JawiCraft)
