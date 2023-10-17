@@ -1,5 +1,6 @@
 ![](https://i.imgur.com/Wo8lhJl.png)
 
+**[Table of Content]**
 - [Home / Laman Utama](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki)
 - JawiCraft Language Pack
   - [Pemasangan / Installation](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-%7C-Pek-Bahasa-JawiCraft#pemasangan--installation)
