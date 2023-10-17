@@ -1,3 +1,4 @@
+![](https://i.imgur.com/Wo8lhJl.png)
 **The official Wiki for everything Minecraft: Edisi Melayu**
 
 `This wiki is still in development`
