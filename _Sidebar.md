@@ -2,7 +2,10 @@
 <h3 align="center"> The Official Wiki
 
 **[Table of Content]**
-- [Home / Laman Utama](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki)
+### [Laman Utama / Home](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki)
+### General
+- [Panduan Terjemahan Jawi / Jawi Translation Guide](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Minecraft-Jawi-Translation-Guide-%7C-Panduan-Terjemahan-Jawi-untuk-Minecraft)
+### Resource Packs
 - JawiCraft Language Pack
   - [Pemasangan / Installation](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-%7C-Pek-Bahasa-JawiCraft#pemasangan--installation)
   - [Pepijat / Bugs](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-%7C-Pek-Bahasa-JawiCraft#pepijat--bugs)
