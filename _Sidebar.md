@@ -1,4 +1,4 @@
-# MCEM: Wiki
+![](https://i.imgur.com/Wo8lhJl.png)
 
 - [Home / Laman Utama](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki)
 - JawiCraft Language Pack
