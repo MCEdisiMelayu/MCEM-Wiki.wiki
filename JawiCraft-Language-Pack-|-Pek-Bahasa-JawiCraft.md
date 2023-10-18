@@ -11,6 +11,12 @@
 ## [Untuk Semua Versi / For All Versions]
 1. Jawi-exclusive characters don't connect with the normal Arabic characters ([MC-226357](https://bugs.mojang.com/browse/MC-226357))
 
+## [Untuk Versi <1.20 / For Versions <1.20]
+1. Reversed Comma doesn't render properly when using the Unicode font ([MC-261626](https://bugs.mojang.com/browse/MC-261626))
+
+## [Untuk Versi <1.16 dan 1.16.2-1.18.2 / For Versions <1.16 and 1.16.2-1.18.2]
+1. The Zero-Width Non-Joiner shows as a "ZWNJ" box ([MC-226359](https://bugs.mojang.com/browse/MC-226359))
+
 ## [Untuk Versi <1.16.2 / For Versions <1.16.2]
 1. '/list uuids' shows parentheses incorrectly for right-to-left languages ([MC-190856](https://bugs.mojang.com/browse/MC-190856))
 2. Switched square brackets for right-to-left languages ([MC-191571](https://bugs.mojang.com/browse/MC-191571))
@@ -18,10 +24,3 @@
 4. Advancement announcement message has switched brackets for right-to-left languages ([MC-190852](https://bugs.mojang.com/browse/MC-190852))
 5. '/' (slash) in chat and command block shows legacy formatting symbol for right-to-left languages ([MC-190860](https://bugs.mojang.com/browse/MC-190860))
 6. Brackets in potion effects are reversed in right-to-left languages ([MC-190892](https://bugs.mojang.com/browse/MC-190892))
-
-
-## [Untuk Versi <1.16 dan 1.16.2-1.18.2 / For Versions <1.16 and 1.16.2-1.18.2]
-1. The Zero-Width Non-Joiner shows as a "ZWNJ" box ([MC-226359](https://bugs.mojang.com/browse/MC-226359))
-
-## [Untuk Versi <1.20 / For Versions <1.20]
-1. Reversed Comma doesn't render properly when using the Unicode font ([MC-261626](https://bugs.mojang.com/browse/MC-261626))
