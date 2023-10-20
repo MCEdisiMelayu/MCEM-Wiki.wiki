@@ -1,5 +1,3 @@
-# The Jawi Translation Guide for Minecraft! / Panduan Terjemahan Jawi untuk Minecraft
-
 Originally hosted privately by Ahmad Ali Karim [[Website](https://ahmadalikarim.com) / [Twitter/X](https://twitter.com/ahmadalikarim12)]
 
 ---
