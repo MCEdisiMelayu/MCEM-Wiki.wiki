@@ -4,7 +4,7 @@
 2. Pergi ke/Go to Minecraft > Tetapan/Option > Pek Sumber/Resource Pack > Buka Folder Pek/Open Pack Folder
 3. Copy/Cut dan Paste pek sumber yang dimuat turun ke folder yang baru saja dibuka / Copy/Cut and Paste the resource pack into the newly open folder
 4. Kembali ke Minecraft, dan pek [1.xx.x] JawiCraft Language Pack v1.x akan muncul, pilih dan tekan Selesai/Done / Go back to Minecraft, and the [1.xx.x] JawiCraft Language Pack v1.x will appear, apply the pack and click Done
-5. Mulakan semula permainan untuk menerapkan perubahan fon dengan sepenuhnya / Restart the game to fully apply all font changes (due to [this bug](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-%7C-Pek-Bahasa-JawiCraft/untuk-versi-111--for-versions-111))
+5. Mulakan semula permainan untuk menerapkan perubahan fon dengan sepenuhnya / Restart the game to fully apply all font changes (due to [this bug](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-%7C-Pek-Bahasa-JawiCraft#untuk-versi-111--for-versions-111))
 6. Dan selesai / And there you go!
 
 # Pepijat / Bugs
