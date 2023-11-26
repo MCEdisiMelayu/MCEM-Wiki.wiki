@@ -103,3 +103,23 @@ Modrinth | Modrinth | مودرين‌ث
 Blocks (Proper Noun) | Blocks | بلوک‌س
 Python (Proper Noun) | Python | ڤاءيثن
 JavaScript | JavaScript | جاۏاسکريڤ‌ت
+
+## Translations Request / Permohonan Terjemahan / ڤرموهونن ترجمهن
+
+Source term (English)<br />Istilah sumber (bahasa Inggeris)<br />ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script)<br />Istilah sumber (tulisan Rumi)<br />ايستيله سومبر (توليسن رومي)
+:--: | :--:
+Mash-up Pack |  
+Minecoin |  
+%s Double Slab |  
+Shrub |  
+Lesson |  
+Minecraft: Education |  
+Minecraft: Legends |  
+Code Builder |  
+Marketplace |  
+Waterlog/Waterlogged |  
+Gametest |  
+Character Creator |  
+Illager |  
+Immersive Mode (VR) |  
+  |  
