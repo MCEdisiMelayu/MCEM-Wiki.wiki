@@ -104,7 +104,7 @@ Blocks (Proper Noun) | Blocks | بلوک‌س
 Python (Proper Noun) | Python | ڤاءيثن
 JavaScript | JavaScript | جاۏاسکريڤ‌ت
 
-## Translations Request / Permohonan Terjemahan / ڤرموهونن ترجمهن
+## Translation Requests / Permohonan Terjemahan / ڤرموهونن ترجمهن
 
 Source term (English)<br />Istilah sumber (bahasa Inggeris)<br />ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script)<br />Istilah sumber (tulisan Rumi)<br />ايستيله سومبر (توليسن رومي)
 :--: | :--:
