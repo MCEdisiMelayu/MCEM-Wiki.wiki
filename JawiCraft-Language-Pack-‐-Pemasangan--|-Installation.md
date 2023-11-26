@@ -4,4 +4,4 @@
 4. Kembali ke Minecraft, dan pek [1.xx.x] JawiCraft Language Pack v1.x akan muncul, pilih dan tekan Selesai/Done<br />Go back to Minecraft, and the [1.xx.x] JawiCraft Language Pack v1.x will appear, apply the pack and click Done
 5. Pergi ke Tetapan/Option > Bahasa/Language, dan scroll ke paling bawah dan pilih "بهاس ملايو (مليسيا)"<br />Go to Option > Language, scroll to the very bottom and choose "بهاس ملايو (مليسيا)"
 6. [Untuk versi 1.7-1.10 sahaja] Mulakan semula permainan untuk menerapkan perubahan fon dengan sepenuhnya<br />[For versions 1.7-1.10 only] Restart the game to fully apply all font changes (due to [this bug](https://bugs.mojang.com/browse/MC-41270))
-7. Dan siap!<>And there you go!
+7. Dan siap!<br />And there you go!
