@@ -109,17 +109,17 @@ JavaScript | JavaScript | جاۏاسکريڤ‌ت
 Source term (English)<br />Istilah sumber (bahasa Inggeris)<br />ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script)<br />Istilah sumber (tulisan Rumi)<br />ايستيله سومبر (توليسن رومي)
 :--: | :--:
 Mash-up Pack |  
-Minecoin |  
-%s Double Slab |  
-Shrub |  
-Lesson |  
-Minecraft: Education |  
-Minecraft: Legends |  
-Code Builder |  
-Marketplace |  
-Waterlog/Waterlogged |  
-Gametest |  
-Character Creator |  
-Illager |  
-Immersive Mode (VR) |  
+Minecoin | Minecoin
+%s Double Slab | 
+Shrub | Belukar
+Lesson | Pelajaran
+Minecraft: Education | Minecraft: Education
+Minecraft: Legends | Minecraft: Legends
+Code Builder | Pembina Kod
+Marketplace | Pasar
+Waterlog/Waterlogged | Berair (cth. Waterlogged Stairs = Tangga Berair)
+Gametest | 
+Character Creator | Pereka Watak
+Illager | Orang Jahat
+Immersive Mode (VR) | Mod Imersif (VR)
   |  
