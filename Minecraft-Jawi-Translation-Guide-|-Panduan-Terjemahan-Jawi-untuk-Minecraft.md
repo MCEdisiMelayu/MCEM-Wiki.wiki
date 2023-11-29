@@ -1,3 +1,4 @@
+Maintained by NuruddinPlays and Ahmad Ali Karim<br />
 Originally hosted privately by Ahmad Ali Karim [[Website](https://ahmadalikarim.com) / [Twitter/X](https://twitter.com/ahmadalikarim12)]
 
 ---
@@ -11,35 +12,34 @@ Mojang | Mojang | موجڠ
 Java Edition | Edisi Java | ايديسي جاۏا
 Bedrock Edition | Edisi Bedrock | ايديسي بيدروک
 Minecraft: Dungeons | Minecraft: Dungeons | ماءينکرف‌ت: دنجن‌س
+Realm / Realms | Realm / Realms | ريل‌م / ريل‌م‌س
 Overworld | Permukaan | ڤرموکاءن
-Redstone | Redstone | ريدستون
-Creeper | Creeper | کريڤر
-Evoker | Pawang | ڤاوڠ
-Vindicator | Pembela | ڤمبيلا
-Vex | Bajang | باجڠ
-Bad Omen | Badi | بادي
-Tipped Arrow | Anak Panah Disapu | انق ڤانه دساڤو
-Prismarine | Prismarin | ڤريسمارين
-Mooshroom | Mooshroom | موشروم
-Sculk | Sculk | سکل‌ک
+Nether | Nether | نيذر
 End | End | ءين‌د
+Mooshroom | Mooshroom | موشروم
+Creeper | Creeper | کريڤر
 Ender | Ender | ءيندر
 Enderman | Enderman | ءيندرمين
 Endermite | Endermite | ءيندرماءيت
-Shulker | Shulker | شلکر
-Purpur | Purpur | ڤرڤر
-Realm / Realms | Realm / Realms | ريل‌م / ريل‌م‌س
-Nether | Nether | نيذر
-Netherrack | Netherrack | نيذريک
-Nylium | Nilium | نيليوم
+Evoker | Pawang | ڤاوڠ
 Ghast | Ghast | ݢس‌ت
+Shulker | Shulker | شلکر
 Piglin | Piglin | ڤيݢلين
 Hoglin | Hoglin | هوݢلين
 Zoglin | Zoglin | زوݢلين
+Vindicator | Pembela | ڤمبيلا
+Vex | Bajang | باجڠ
 Wither | Wither | ويذر
+Bad Omen | Badi | بادي
 Netherite | Netherit | نيذريت
-
-</div><br /></b>
+Netherrack | Netherrack | نيذريک
+Nylium | Nilium | نيليوم
+Prismarine | Prismarin | ڤريسمارين
+Purpur | Purpur | ڤرڤر
+Redstone | Redstone | ريدستون
+Sculk | Sculk | سکل‌ک
+Tipped Arrow | Anak Panah Disapu | انق ڤانه دساڤو
+Torchflower | Tepus Api | تڤوس اڤي
 
 ---
 
@@ -47,32 +47,44 @@ Netherite | Netherit | نيذريت
 
 Source term (English) <br /> Istilah sumber (bahasa Inggeris) <br /> ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script) <br /> Istilah sumber (tulisan Rumi) <br /> ايستيله سومبر (توليسن رومي) | Target term (Jawi script) <br /> Istilah sasar (tulisan Jawi) <br /> ايستيله ساسر (توليسن جاوي)
 :--: | :--: | :--:
-Birch | Birch | برچ
-Husk | Mumia | موميا
-TNT | TNT | ترينيتروتولوينا
-Axolotl | Axolotl | اکزولوتل
-Basalt | Basalt | باسل‌ت
 Azure Bluet | Azure Bluet | ايزور بلوءيت
+Basalt | Basalt | باسل‌ت
+Birch | Birch | برچ
+Bundle | Guni | ݢوني
 Cornflower | Cornflower | کورنفلاور
+Jigsaw | Suai-Jodoh | سواي جودوه
+Lilac | Lilac | لايليک
 Peony | Peony | ڤيوني
 Poppy | Popi | ڤوڤي
-Golem | Golem | ݢولم
-Demo | Demo | ديمو
-Hardcore | Tegar | تݢر
-Ok | OK | اوکي
-HYPERSPEED!!! | HIPERLAJU!!! | هيڤرلاجو!!!
-\*yawn\* | \*kuap\* | \*کواڤ\*
-Lilac | Lilac | لايليک
-Armor | Zirah | زيره
-Helmet | Ketopong | کتوڤوڠ
-Blaze | Kemamang | کمامڠ
-Drowned | Si Lemas | سي لمس
-Stray | Si Liar | سي ليار
-Slime | Lelendir | للندير
-Fox | Rubah | روبه
+Shrub | Belukar | بلوکر
+TNT | TNT | ترينيتروتولوينا / تي.عين.تي
 Warped | Gila | ݢيلا
+Waterlog/Waterlogged<br />(example: Waterlogged Stairs) | Berair<br />(contoh: Tangga Berair) | براءير<br />(چونتوه: تڠݢ براءير)
+Armor | Zirah | زيره
+Armor Trims | Hiasan Zirah | هياسن زيره
+Helmet | Ketopong | کتوڤوڠ
+Allay | Pepari | ڤڤاري
+Axolotl | Axolotl | اکزولوتل
+Blaze | Kemamang | کمامڠ
+Breeze | Halimbubu | هاليمبوبو
+Drowned | Si Lemas | سي لمس
+Fox | Rubah | روبه
+Golem | Golem | ݢولم
+Husk | Mumia | موميا
+Illager | Orang Jahat | اورڠ جاهت 
+Nitwit | Orang Jahil | اورڠ جاهيل
+Slime | Lelendir | للندير
+Stray | Si Liar | سي ليار
 Warden | Penunggu | ڤنوڠݢو
-Bundle | Guni | ݢوني
+Character Creator | Pereka Watak | ڤريک واتق   
+Demo | Demo | ديمو
+Fabulous | Menawan | مناون
+Hardcore | Tegar | تݢر
+HYPERSPEED!!! | HIPERLAJU!!! | هيڤرلاجو!!!
+Lesson | Pelajaran | ڤلاجرن
+Marketplace | Pasar | ڤاسر
+Ok | OK | اوکي
+\*yawn\* | \*kuap\* | \*کواڤ\*
 
 ---
 
@@ -80,46 +92,50 @@ Bundle | Guni | ݢوني
 
 Source term (English) <br /> Istilah sumber (bahasa Inggeris) <br /> ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script) <br /> Istilah sumber (tulisan Rumi) <br /> ايستيله سومبر (توليسن رومي) | Target term (Jawi script) <br /> Istilah sasar (tulisan Jawi) <br /> ايستيله ساسر (توليسن جاوي)
 :--: | :--: | :--:
-Input | Input | اينڤوت
-Output | Output | اءوتڤوت
-Unicode | Unikod | اونيکود
-Mipmap | Mipmap | ميڤمڤ
-Index | Indeks | اينديک‌س
+Anisotropic | Anisotropik | انيسوتروڤيک
+Antialiased | Diantialiaskan | دأنتيألياسکن
+Antialiasing | Antipengaliasan | انتيڤڠألياسن
 Boolean | Boolean | بوليئن
+Cascading | Melata | ملات
+Code Builder | Pembina Kod | ڤمبينا کود
 Debug | Antipepijat | انتيڤڤيجت
 Debug | Nyahpepijat | ڽهڤڤيجت
-Offset | Ofset | اوفسيت
 Exponent | Eksponen | ايکسڤونن
-Tick | Detik | دتيق
-Hotbar | Palang Utama | ڤالڠ اوتام
-Anisotropic | Anisotropik | انيسوتروڤيک
 Framebuffer | Penimbal Kerangka | ڤنيمڤل کرڠک
+Hotbar | Palang Utama | ڤالڠ اوتام
+Immersive Mode | Mod Imersif | مود ايمرسيف
+Index | Indeks | اينديک‌س
+Input | Input | اينڤوت
+Minimap | Peta Mini | ڤتا ميني
+Mipmap | Mipmap | ميڤمڤ
+Occlusion | Oklusi | 
+Offset | Ofset | اوفسيت
+Output | Output | اءوتڤوت
+Overlay | Lembaran Atas | لمبرن اتس
 Parameter | Parameter | ڤاراميتر
-Twitch (Proper Noun) | Twitch | تويچ
-Crowdin | Crowdin | کراءودين
-PlanetMinecraft | PlanetMinecraft | ڤلينيت‌ماءينکرف‌ت
-CurseForge | CurseForge | کرس‌فورج
-Modrinth | Modrinth | مودرين‌ث
+Shader | Pembayang | ڤمبايڠ
+Tick | Detik | دتيق
+Unicode | Unikod | اونيکود
 Blocks (Proper Noun) | Blocks | بلوک‌س
-Python (Proper Noun) | Python | ڤاءيثن
+Crowdin | Crowdin | کراءودين
+CurseForge | CurseForge | کرس‌فورج
 JavaScript | JavaScript | جاۏاسکريڤ‌ت
+Modrinth | Modrinth | مودرين‌ث
+PlanetMinecraft | PlanetMinecraft | ڤلينيت‌ماءينکرف‌ت
+Python (Proper Noun) | Python | ڤاءيثن
+Twitch (Proper Noun) | Twitch | تويچ
 
 ## Translation Requests / Permohonan Terjemahan / ڤرموهونن ترجمهن
 
 Source term (English)<br />Istilah sumber (bahasa Inggeris)<br />ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script)<br />Istilah sumber (tulisan Rumi)<br />ايستيله سومبر (توليسن رومي) | Target term (Jawi script) <br /> Istilah sasar (tulisan Jawi) <br /> ايستيله ساسر (توليسن جاوي)
 :--: | :--: | :--: | 
-Mash-up Pack |  |  | 
-Minecoin | Minecoin |  | 
-%s Double Slab | |  | 
-Shrub | Belukar |  | 
-Lesson | Pelajaran |  | 
-Minecraft: Education | Minecraft: Education |  | 
-Minecraft: Legends | Minecraft: Legends |  | 
-Code Builder | Pembina Kod |  | 
-Marketplace | Pasar |  | 
-Waterlog/Waterlogged | Berair (cth. Waterlogged Stairs = Tangga Berair) |  | 
-Gametest | |  | 
-Character Creator | Pereka Watak |  | 
-Illager | Orang Jahat|  | 
-Immersive Mode (VR) | Mod Imersif (VR)|  | 
-|  |  
+Mash-up Pack |  | 
+Minecoin | Minecoin | 
+%s Double Slab | | 
+Minecraft: Education | Minecraft: Education |  
+Minecraft: Legends | Minecraft: Legends |  
+Gametest | |  
+Culling |  |  
+Yaw |  | 
+Pitch |  | 
+Waypoint |  | 
