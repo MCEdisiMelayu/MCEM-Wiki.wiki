@@ -106,20 +106,20 @@ JavaScript | JavaScript | جاۏاسکريڤ‌ت
 
 ## Translation Requests / Permohonan Terjemahan / ڤرموهونن ترجمهن
 
-Source term (English)<br />Istilah sumber (bahasa Inggeris)<br />ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script)<br />Istilah sumber (tulisan Rumi)<br />ايستيله سومبر (توليسن رومي)
-:--: | :--:
-Mash-up Pack |  
-Minecoin | Minecoin
-%s Double Slab | 
-Shrub | Belukar
-Lesson | Pelajaran
-Minecraft: Education | Minecraft: Education
-Minecraft: Legends | Minecraft: Legends
-Code Builder | Pembina Kod
-Marketplace | Pasar
-Waterlog/Waterlogged | Berair (cth. Waterlogged Stairs = Tangga Berair)
-Gametest | 
-Character Creator | Pereka Watak
-Illager | Orang Jahat
-Immersive Mode (VR) | Mod Imersif (VR)
-  |  
+Source term (English)<br />Istilah sumber (bahasa Inggeris)<br />ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script)<br />Istilah sumber (tulisan Rumi)<br />ايستيله سومبر (توليسن رومي) | Target term (Jawi script) <br /> Istilah sasar (tulisan Jawi) <br /> ايستيله ساسر (توليسن جاوي)
+:--: | :--: | :--: | 
+Mash-up Pack |  |  | 
+Minecoin | Minecoin |  | 
+%s Double Slab | |  | 
+Shrub | Belukar |  | 
+Lesson | Pelajaran |  | 
+Minecraft: Education | Minecraft: Education |  | 
+Minecraft: Legends | Minecraft: Legends |  | 
+Code Builder | Pembina Kod |  | 
+Marketplace | Pasar |  | 
+Waterlog/Waterlogged | Berair (cth. Waterlogged Stairs = Tangga Berair) |  | 
+Gametest | |  | 
+Character Creator | Pereka Watak |  | 
+Illager | Orang Jahat|  | 
+Immersive Mode (VR) | Mod Imersif (VR)|  | 
+|  |  
