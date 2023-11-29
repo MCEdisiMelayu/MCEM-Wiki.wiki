@@ -112,6 +112,7 @@ Occlusion | Oklusi | اوكلوسي
 Offset | Ofset | اوفسيت
 Output | Output | اءوتڤوت
 Overlay | Lembaran Atas | لمبرن اتس
+Overlay | Tindanan | تيندنن
 Parameter | Parameter | ڤاراميتر
 Shader | Pembayang | ڤمبايڠ
 Tick | Detik | دتيق
