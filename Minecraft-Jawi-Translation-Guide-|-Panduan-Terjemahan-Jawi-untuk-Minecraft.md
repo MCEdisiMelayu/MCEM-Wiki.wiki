@@ -108,7 +108,7 @@ Index | Indeks | اينديک‌س
 Input | Input | اينڤوت
 Minimap | Peta Mini | ڤتا ميني
 Mipmap | Mipmap | ميڤمڤ
-Occlusion | Oklusi | 
+Occlusion | Oklusi | اوكلوسي
 Offset | Ofset | اوفسيت
 Output | Output | اءوتڤوت
 Overlay | Lembaran Atas | لمبرن اتس
