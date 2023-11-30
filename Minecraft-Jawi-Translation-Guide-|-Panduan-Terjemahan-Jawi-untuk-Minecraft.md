@@ -16,13 +16,13 @@ Realm / Realms | Realm / Realms | ريل‌م / ريل‌م‌س
 Overworld | Permukaan | ڤرموکاءن
 Nether | Nether | نيذر
 End | End | ءين‌د
-Mooshroom | Mooshroom | موشروم
 Creeper | Creeper | کريڤر
 Ender | Ender | ءيندر
 Enderman | Enderman | ءيندرمين
 Endermite | Endermite | ءيندرماءيت
 Evoker | Pawang | ڤاوڠ
 Ghast | Ghast | ݢس‌ت
+Mooshroom | Mooshroom | موشروم
 Shulker | Shulker | شلکر
 Piglin | Piglin | ڤيݢلين
 Hoglin | Hoglin | هوݢلين
