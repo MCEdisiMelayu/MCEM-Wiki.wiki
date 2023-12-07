@@ -1,0 +1,13 @@
+
+| Penyumbang<br />Contributor | Sumbangan<br />Contribution | Pautan<br />Link |
+| :--- | :--- | :--- |
+| Muhammad Nuruddin<br />(NuruddinPlays) | Founder of Minecraft: Edisi Melayu<br />Project Maintainer<br />JawiCraft Lead Author<br />Senjata Melayu Lead Author<br />Busana Melayu Co-author<br />BetterMalay Author<br />[MCSplashes] Splash Text Malay & Jawi Translations | [YouTube](https://youtube.com/@NuruddinPlays)<br>[Twitter/X](https://twitter.com/NuruddinPlays)<br>[Instagram](https://instagram.com/@nuruddinplays)<br>[GitHub](https://github.com/NuruddinPlays)<br>[CurseForge](https://www.curseforge.com/members/nuruddinplays/projects)<br>[Modrinth](https://modrinth.com/user/NuruddinPlays)<br>[PlanetMinecraft](https://www.planetminecraft.com/member/nuruddinplays/)<br>[Redirects Page](https://bit.ly/NuruddinPlays) |
+| Ahmad Ali Karim<br />(EmpAhmadK/AhmadAliKarim) | Official Minecraft Proofreader (Rumi and Jawi Malay)<br />Jawi Translation Guide Author<br />JawiCraft Co-author<br />JawiCraft Proofreader<br />Senjata Melayu Design Assistance<br />[MCSplashes] Splash Text Malay Translations<br />  | [Website](https://ahmadalikarim.com/)<br />[Twitter/X](https://twitter.com/ahmadalikarim12)<br />[YouTube](https://www.youtube.com/@AhmadAliKarimOfficial)<br />[Instagram](https://instagram.com/ahmadalikarimofficial)<br />[GitHub](https://github.com/EmpAhmadK) |
+| Niskala Airaha<br />(Niskala5570/Kazuki278) | JawiCraft Translator | [GitHub](https://github.com/Niskala5570)<br />[Twitter/X](https://twitter.com/niskala5570)<br />[YouTube](https://youtube.com/@niskala5570)<br />[Redirects Page](https://www.niskala.my.eu.org/) |
+| Naufal Rizky Rahardian<br />(ekirahardian) | JawiCraft Translator | none |
+| Jonnas JZG<br />(jonnaszamanone) | JawiCraft Translator | none |
+| flurrry | Busana Melayu Author | [CurseForge](https://www.curseforge.com/members/flurrrrrrrry/projects)<br />[PlanetMinecraft](https://www.planetminecraft.com/member/flurrry/) |
+| Muhammad Izhar Khan<br />(CP_131) | Senjata Melayu - Idea for Machete/Parang | none |
+| Muhammad Rayyan<br />(LitBoiss) | Senjata Melayu - Idea Keris | none |
+| SmajloSlovakian | MCSplashes Project Owner | [MCSplashes GitHub Page](https://github.com/SmajloSlovakian/MinecraftSplashTextTranslation)<br />[GitHub](https://github.com/SmajloSlovakian)<br />[Modrinth](https://modrinth.com/user/SmajloSlovakian) |
+| Muhammad Nurrizq Syawal<br />(Nyuriz) | [MCSplashes] Splash Text Malay Translations | none |
