@@ -1,1 +1,11 @@
-under construction
+# v1.0 [??/12/2023]
+ - Initial Release
+ - 1.13+ translations are based on the 1.20.x translations
+ - 1.13+ translations are backported to pre-1.13 versions
+ - Added Malay translations of the splash texts and credits job names
+   - Original translations are taken from the [MCSplahes](https://github.com/SmajloSlovakian/MinecraftSplashTextTranslation) project, by SmajloSlovakian
+ - Changed the "Java Edition" subtitle to "Edisi Java"
+ - Fixed some untranslated painting names (1.19.3+)
+ - Added translations exclusive to Combat Test 8c (1.16.2)
+ - Fixed the "Copyright Mojang AB" text for `zlm_arab` (Jawi Malay), due to the bugged alignment which cause some characters to not render at all (1.20.2+)
+ - Additional splash texts are grabbed from the JawiCraft Language Pack's list of splash text
