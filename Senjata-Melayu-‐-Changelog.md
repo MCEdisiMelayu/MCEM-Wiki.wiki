@@ -8,7 +8,7 @@
   - Now for anyone that want to use this pack in versions like 1.8 or 1.12, go ahead! It should work as intended now! (hopefully)
 - [Pre-1.13] Added support for Jawi translations (via the JawiCraft Language Pack)
 
-# v1.1.1 [Bedrock Only]
+# v1.1.1 Hotfix (16/1/2023) [Bedrock Only]
 - Fixed an error in the pack's UUID
 
 # v1.1 (5/1/2023) [Java 1.7-1.19 & Bedrock]
