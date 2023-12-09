@@ -2,7 +2,7 @@
  - Initial Release
  - 1.13+ translations are based on the 1.20.x translations
  - 1.13+ translations are backported to pre-1.13 versions
- - Added Malay translations of the splash texts and credits job names
+ - Added Malay translations of the End Poem, splash texts and job position names within the credits
    - Original translations are taken from the [MCSplahes](https://github.com/SmajloSlovakian/MinecraftSplashTextTranslation) project, by SmajloSlovakian
  - Changed the "Java Edition" subtitle to "Edisi Java"
  - Fixed some untranslated painting names (1.19.3+)
