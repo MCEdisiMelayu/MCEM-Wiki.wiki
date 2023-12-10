@@ -9,3 +9,4 @@
  - Added translations exclusive to Combat Test 8c (1.16.2)
  - Un-Jawi-fied the "Copyright Mojang AB" text for `zlm_arab` (Jawi Malay), due to the alignment issues which cause some characters to be rendered out of bounds (1.20.2+)
  - Additional splash texts are grabbed from the JawiCraft Language Pack's list of splash text
+ - Added pack credits, both in-game and as a text file in each zip files
