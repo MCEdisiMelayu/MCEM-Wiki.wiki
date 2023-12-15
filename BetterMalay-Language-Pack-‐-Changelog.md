@@ -1,4 +1,4 @@
-# v1.0 (??/12/2023) [1.6 - 1.20]
+# v1.0 (15/12/2023) [1.6 - 1.20]
  - Initial Release
  - 1.13+ translations are based on the 1.20.x translations
  - 1.13+ translations are backported to pre-1.13 versions
