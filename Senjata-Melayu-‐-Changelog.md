@@ -1,4 +1,4 @@
-# v1.2 (??/12/2023) [Java 1.7-1.20]
+# v1.2 (15/12/2023) [Java 1.7-1.20]
 - Initial Modrinth release!
 - Added 1.20 support
 - Removed the `ms_arab_my` language file, as it was no longer used by the JawiCraft Language Pack (which now uses `zlm_arab` instead, which is what is used in-game in 1.19+ versions)
