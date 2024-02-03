@@ -11,10 +11,7 @@
 <a href="https://www.planetminecraft.com/texture-pack/bedrock-keris-melayu-malay-keris/"><img src="https://github.com/blryface/blurrybadges/blob/main/badges/64h/Avaliable%20On%20PMC.png?raw=true"></a>
 
 # Busana Melayu (Java) - v1.4
-<a href="https://modrinth.com/resourcepack/busana-melayu/"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png"></a>
-
-## Busana Melayu (Java) - v1.3 (Outdated)
-<a href="https://www.curseforge.com/minecraft/texture-packs/busana-melayu"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/curseforge_64h.png"></a>
+<a href="https://modrinth.com/resourcepack/busana-melayu/"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png"></a> <a href="https://www.curseforge.com/minecraft/texture-packs/busana-melayu"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/curseforge_64h.png"></a>
 
 # Busana Melayu (Bedrock) - v1.0
 <a href="https://www.planetminecraft.com/texture-pack/busana-melayu-bedrock-port"><img src="https://github.com/blryface/blurrybadges/blob/main/badges/64h/Avaliable%20On%20PMC.png?raw=true"></a>
