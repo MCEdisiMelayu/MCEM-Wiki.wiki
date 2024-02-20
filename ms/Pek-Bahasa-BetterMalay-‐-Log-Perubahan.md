@@ -1,0 +1,12 @@
+# v1.0 (15/12/2023) [1.6 - 1.20]
+  - Terbitan Pertama!
+  - Terjemahan versi 1.13+ adalah berdasarkan terjemahan versi 1.20.x
+  - Terjemahan versi terjemahan telah dibawa kepada versi pra-1.13
+  - Menambah terjemahan Bahasa Melayu bagi End Poem, teks tampilan dan nama jawatan pekerjaan dalam penghargaan
+    - Terjemahan asal diambil daripada projek [MCSplahes](https://github.com/SmajloSlovakian/MinecraftSplashTextTranslation), oleh SmajloSlovakian
+  - Menukar logo sari kata "Java Edition" kepada "Edisi Java"
+  - Memperbaiki beberapa nama lukisan yang tidak diterjemahkan (1.19.3+)
+  - Menambah terjemahan eksklusif untuk Combat Test 8c (1.16.2)
+  - Menyah-Jawi-kan teks "Hak Cipta Mojang AB" untuk `zlm_arab`, disebabkan isu penjajaran yang menyebabkan beberapa aksara dipaparkan di luar sempadan skrin (1.20.2+)
+  - Teks tampilan tambahan diambil daripada senarai teks tampilan Pek Bahasa JawiCraft
+  - Menambahkan penghargaan pek di dalam permainan dan sebagai fail teks dalam setiap fail zip
