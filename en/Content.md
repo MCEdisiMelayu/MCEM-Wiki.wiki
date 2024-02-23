@@ -9,24 +9,24 @@
 ## General
 - [Official Website (English)](https://bit.ly/MCEMWebsite)
 - [Bug Tracker](https://github.com/Minecraft-EdisiMelayu/MCEM-BugTracker)
-- [Malay Translation Guide](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/Panduan-Penterjemahan-Minecraft-(Rumi-dan-Jawi))
+- [Malay Translation Guide](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Panduan-Penterjemahan-Minecraft-(Rumi-dan-Jawi))
 
 ## Resource Packs
-- [Download Pages](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/Resource-Pack-Download-Pages)
-- [Pairing Packs?](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/MCEM-%E2%80%90-Pairing-Packs)
+- [Download Pages](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Resource-Pack-Download-Pages)
+- [Pairing Packs?](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM-%E2%80%90-Pairing-Packs)
 - JawiCraft Language Pack
-  - [Installation](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/JawiCraft-Language-Pack-‐-Installation)
-  - [Bugs](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/JawiCraft-Language-Pack-‐-Bugs)
+  - [Installation](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-‐-Installation)
+  - [Bugs](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-‐-Bugs)
   - [Archive](https://github.com/Minecraft-EdisiMelayu/Arkib-JawiCraft)
 - BetterMalay Language Pack
-  - [Installation](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/BetterMalay-Language-Pack-‐-Installation)
+  - [Installation](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/BetterMalay-Language-Pack-‐-Installation)
 - Busana Melayu
-  - [Known Problems](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/Busana-Melayu---Known-Problems)
+  - [Known Problems](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Busana-Melayu---Known-Problems)
 
 ## Changelog
-- [JawiCraft Language Pack](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/JawiCraft-Language-Pack-‐-Changelog)
-- [BetterMalay Language Pack](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/BetterMalay-Language-Pack-‐-Changelog)
-- [Senjata Melayu](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/Senjata-Melayu-‐-Changelog)
-- [Busana Melayu](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/Busana-Melayu---Changelog)
+- [JawiCraft Language Pack](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-‐-Changelog)
+- [BetterMalay Language Pack](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/BetterMalay-Language-Pack-‐-Changelog)
+- [Senjata Melayu](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Senjata-Melayu-‐-Changelog)
+- [Busana Melayu](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Busana-Melayu---Changelog)
 
-## [Credits](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/MCEM-‐-Credits)
+## [Credits](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM-‐-Credits)

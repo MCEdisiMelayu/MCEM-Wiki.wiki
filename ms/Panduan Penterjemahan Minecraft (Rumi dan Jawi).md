@@ -1,4 +1,4 @@
-Coming from the English wiki? [Use this link to go back when you're finished!](https://github.com/Minecraft-EdisiMelayu/MCEM-NewWikiTest/wiki/Content)
+Coming from the English wiki? [Use this link to go back when you're finished!](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Content)
 
 - Maintained by NuruddinPlays and Ahmad Ali Karim<br />Originally hosted privately by Ahmad Ali Karim [[Website](https://ahmadalikarim.com) / [Twitter/X](https://twitter.com/ahmadalikarim12)]<br />
 - Diselenggarakan oleh NuruddinPlays dan Ahmad Ali Karim<br />Asalnya dihoskan secara peribadi oleh Ahmad Ali Karim [[Laman Web](https://ahmadalikarim.com) / [Twitter/X](https://twitter.com/ahmadalikarim12)]
