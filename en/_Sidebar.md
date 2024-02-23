@@ -4,7 +4,7 @@
 # [Content]
 ## [Home](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Content)
 ## General
-- [Official Website (English)](https://sites.google.com/view/mcedisimelayu/laman-utama)
+- [Official Website (English)](https://bit.ly/MCEMWebsite)
 - [Bug Tracker](https://github.com/Minecraft-EdisiMelayu/MCEM-BugTracker)
 - [Jawi Translation Guide](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Panduan-Penterjemahan-Minecraft-(Rumi-dan-Jawi))
 
