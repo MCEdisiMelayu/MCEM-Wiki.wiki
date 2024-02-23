@@ -5,7 +5,6 @@
 </p>
 <h3 align="center"> The Official Minecraft: Edisi Melayu Wiki
 
-<<<<<<< Updated upstream
 **[Table of Content]**
 ### [Laman Utama / Home](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki)
 ### General
@@ -31,8 +30,3 @@
 - Busana Melayu
 
 ### [Credits](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM-‐-Credits)
-=======
-# [Choose Your Language]<br />
-### [English](Content)<br />
-### [Bahasa Melayu](Kandungan)
->>>>>>> Stashed changes
