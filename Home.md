@@ -5,6 +5,6 @@
 </p>
 <h3 align="center"> The Official Minecraft: Edisi Melayu Wiki
 
-# [Choose Your Language]<br />
-## [English](Content)<br />
-## [Bahasa Melayu](Kandungan)
+## [Choose Your Language]<br />
+### [English](Content)<br />
+### [Bahasa Melayu](Kandungan)
