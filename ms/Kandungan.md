@@ -7,7 +7,7 @@
 
 # [Kandungan]
 ## Umum
-- [Laman Sesawang Rasmi (Bahasa Melayu)](https://sites.google.com/view/mcedisimelayu/laman-utama)
+- [Laman Sesawang Rasmi (Bahasa Melayu)](https://bit.ly/LamanWebMCEM)
 - [Tempat Melaporkan Pepijat](https://github.com/Minecraft-EdisiMelayu/MCEM-BugTracker)
 - [Panduan Terjemahan](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Panduan-Penterjemahan-Minecraft-(Rumi-dan-Jawi))
 
