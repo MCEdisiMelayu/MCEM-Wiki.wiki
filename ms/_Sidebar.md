@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/Wo8lhJl.png)
-<h3 align="center"> The Official Minecraft: Edisi Melayu Wiki
+<h3 align="center"> Wiki Minecraft: Edisi Melayu Rasmi
 
-# [Table of Content]
+# [Kandungan]
 ## [Laman Utama](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Kandungan)
 ## Umum
 - [Laman Sesawang Rasmi (Bahasa Melayu)](https://bit.ly/LamanWebMCEM)
