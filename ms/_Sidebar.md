@@ -1,4 +1,4 @@
-![](https://i.imgur.com/Wo8lhJl.png)
+![](https://imgur.com/0HxIaqK.png)
 <h3 align="center"> Wiki Minecraft: Edisi Melayu Rasmi
 
 # [Kandungan]
