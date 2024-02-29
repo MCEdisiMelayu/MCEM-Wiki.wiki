@@ -10,7 +10,7 @@
 
 ## Server Discord
 ### Susun atur saluran-saluran di server Discord ini kini lebih kemas dan teratur
-- #‌ambil-peranan-role kini telah digantikan dengan <id:customize> melalui sistem Onboarding
+- #‌ambil-peranan-role kini telah digantikan dengan `Channels & Roles` melalui sistem Onboarding
   - Kepada yang sudah memilih roles sebelum perubahan ini tidak perlu memilih semula role melalui laman itu
 - Role @‌Rumi & جاوي kini telah diubah menjadi @‌جاوي
    - Kepada sesiapa yang telah memilih role @‌Rumi & جاوي, tetapi bukan role @‌Rumi sebelum pembaharuan ini, anda telah pun diberikan role @‌Rumi secara automatik
