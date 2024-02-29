@@ -27,7 +27,7 @@
 ---
 
 ## Wiki
-### Wiki has been separated into 2 parts, for [English](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Content) and [Malay](https://github.com/ Minecraft-EdisiMalayu/MCEM-Wiki/wiki/Kandungan), with Jawi support coming soon (probably)
+### Wiki has been separated into 2 parts, for [English](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Content) and [Malay](https://github.com/Minecraft-EdisiMalayu/MCEM-Wiki/wiki/Kandungan), with Jawi support coming soon (probably)
 
 ---
 
