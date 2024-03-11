@@ -1,5 +1,7 @@
 # Perubahan Besar sempena peristiwa empat tahun sekali (iaitu 29/2)
 
+[English Version](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/The-Big-Update-for-February-29th)
+
 ---
 
 ## Seluruh MCEM
