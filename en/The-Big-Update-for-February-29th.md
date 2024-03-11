@@ -28,6 +28,19 @@
 
 ---
 
+## Redirect Links Changes
+
+The bit.ly redirect links have been updated to the following:
+https://bit.ly/MCEM-Discord
+https://bit.ly/MCEM-Modrinth
+https://bit.ly/MCEM-GitHub
+And there is also a new addition;
+https://bit.ly/MCEMWebsite
+And this one still works as is
+https://bit.ly/LamanWebMCEM
+
+---
+
 ## Wiki
 ### Wiki has been separated into 2 parts, for [English](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Content) and [Malay](https://github.com/Minecraft-EdisiMalayu/MCEM-Wiki/wiki/Kandungan), with Jawi support coming soon (probably)
 

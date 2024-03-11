@@ -28,6 +28,19 @@
 
 ---
 
+## Perubahan Pautan Ubah Hala
+
+Pautan ubah hala (redirect) bit.ly telah diubah kepada yang berikut:
+https://bit.ly/MCEM-Discord
+https://bit.ly/MCEM-Modrinth
+https://bit.ly/MCEM-GitHub
+Dan ada juga penambahan pautan baharu
+https://bit.ly/MCEMWebsite
+Dan ada yang kekal seperti biasa tanpa perubahan
+https://bit.ly/LamanWebMCEM
+
+---
+
 ## Wiki
 ### Wiki telah dipisahkan menjadi 2 bahagian, untuk [bahasa Inggeris](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Content) dan [bahasa Melayu](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Kandungan), dengan sokongan Jawi akan datang (mungkin)
 
