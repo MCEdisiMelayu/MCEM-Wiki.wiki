@@ -30,14 +30,14 @@
 
 ## Perubahan Pautan Ubah Hala
 
-Pautan ubah hala (redirect) bit.ly telah diubah kepada yang berikut:
-https://bit.ly/MCEM-Discord
-https://bit.ly/MCEM-Modrinth
-https://bit.ly/MCEM-GitHub
-Dan ada juga penambahan pautan baharu
-https://bit.ly/MCEMWebsite
-Dan ada yang kekal seperti biasa tanpa perubahan
-https://bit.ly/LamanWebMCEM
+Pautan ubah hala (redirect) bit.ly telah diubah kepada yang berikut:<br />
+- https://bit.ly/MCEM-Discord
+- https://bit.ly/MCEM-Modrinth
+- https://bit.ly/MCEM-GitHub
+Dan ada juga penambahan pautan baharu<br />
+- https://bit.ly/MCEMWebsite
+Dan ada yang kekal seperti biasa tanpa perubahan<br />
+- https://bit.ly/LamanWebMCEM
 
 ---
 

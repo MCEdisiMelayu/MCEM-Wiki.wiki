@@ -30,14 +30,14 @@
 
 ## Redirect Links Changes
 
-The bit.ly redirect links have been updated to the following:
-https://bit.ly/MCEM-Discord
-https://bit.ly/MCEM-Modrinth
-https://bit.ly/MCEM-GitHub
-And there is also a new addition;
-https://bit.ly/MCEMWebsite
-And this one still works as is
-https://bit.ly/LamanWebMCEM
+The bit.ly redirect links have been updated to the following:<br />
+- https://bit.ly/MCEM-Discord
+- https://bit.ly/MCEM-Modrinth
+- https://bit.ly/MCEM-GitHub
+And there is also a new addition;<br />
+- https://bit.ly/MCEMWebsite
+And this one still works as is<br />
+- https://bit.ly/LamanWebMCEM
 
 ---
 
