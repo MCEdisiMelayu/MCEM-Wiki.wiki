@@ -19,7 +19,7 @@
 - Saluran-saluran berikut telah diubah untuk menggunakan sistem "embed" Discord (dengan bantuan Discohook)
   - `#selamat-datang-welcome` `#soalan-lazim-mcem` `#keterangan-roles`
 - Latar belakang untuk #kedatangan-dan-pemergian telah dikemas kini
-- Ditambah saluran `#jawicraft` `#bettermalay` `#senjata-melayu` `#busana-melayu` sebagai tempat pemberitahuan kemas kini bagi projek-projek tersebut di Modrinth (dengan bantuan @Modrunner#7224
+- Ditambah saluran `#jawicraft` `#bettermalay` `#senjata-melayu` `#busana-melayu` sebagai tempat pemberitahuan kemas kini bagi projek-projek tersebut di Modrinth (dengan bantuan Modrunner)
 - Saluran-saluran berikut telah ditetapkan kepada private
   - `#‌ambil-peranan-role`, `#‌peraturan`, `#‌pautan-penting` - telah digabungkan ke dalam #selamat-datang-welcome
   - `#‌siaran-twitter` - sudah tidak berfungsi
