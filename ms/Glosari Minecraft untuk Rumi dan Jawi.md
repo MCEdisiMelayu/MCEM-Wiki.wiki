@@ -68,6 +68,7 @@ Helmet | Ketopong | کتوڤوڠ
 Allay | Pepari | ڤڤاري
 Axolotl | Axolotl | اکزولوتل
 Blaze | Kemamang | کمامڠ
+Bogged | Lumutan | لوموتن 
 Breeze | Halimbubu | هاليمبوبو
 Drowned | Si Lemas | سي لمس
 Fox | Rubah | روبه
@@ -142,4 +143,3 @@ Culling |  |  |
 Yaw |  |  |
 Pitch |  |  |
 Waypoint |  |  | 
-Bogged |  |  |
