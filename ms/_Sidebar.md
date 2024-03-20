@@ -6,7 +6,7 @@
 ## Umum
 - [Laman Sesawang Rasmi (Bahasa Melayu)](https://bit.ly/LamanWebMCEM)
 - [Tempat Melaporkan Pepijat](https://github.com/Minecraft-EdisiMelayu/MCEM-BugTracker)
-- [Panduan Terjemahan Jawi](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Panduan-Penterjemahan-Minecraft-(Rumi-dan-Jawi))
+- [Glosari Minecraft untuk Rumi dan Jawi](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi)
 
 ## Pek Sumber
 - [Pautan Muat Turun](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Pautan-Muat-Turun-Pek)

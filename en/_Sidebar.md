@@ -6,7 +6,7 @@
 ## General
 - [Official Website (English)](https://bit.ly/MCEMWebsite)
 - [Bug Tracker](https://github.com/Minecraft-EdisiMelayu/MCEM-BugTracker)
-- [Jawi Translation Guide](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Panduan-Penterjemahan-Minecraft-(Rumi-dan-Jawi))
+- [Minecraft Malay Glossary](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi)
 
 ## Resource Packs
 - [Download Pages](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Resource-Pack-Download-Pages)
