@@ -10,10 +10,13 @@
 - [Laman Sesawang Rasmi (Bahasa Melayu)](https://bit.ly/LamanWebMCEM)
 - [Tempat Melaporkan Pepijat](https://github.com/Minecraft-EdisiMelayu/MCEM-BugTracker)
 - [Glosari Minecraft untuk Rumi dan Jawi](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi)
+- [Pertubuhan di Modrinth](https://bit.ly/MCEM-Modrinth)
+- [MCEM di Twitter](https://twitter.com/MC_EdisiMelayu)
+- [Pelayan Discord MCEM](https://bit.ly/MCEM-Discord)
 
 ## Pek Sumber
 - [Pautan Muat Turun](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Pautan-Muat-Turun-Pek)
-- [Menggandingkan Pek?](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM-%E2%80%90-Menggandingkan-Pek)
+- [Penggandingkan Pek](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM-%E2%80%90-Menggandingkan-Pek)
 - JawiCraft Language Pack
   - [Pemasangan](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Pek-Bahasa-JawiCraft-%E2%80%90-Pemasangan)
   - [Pepijat](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Pek-Bahasa-JawiCraft-%E2%80%90-Pepijat)

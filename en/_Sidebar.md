@@ -7,10 +7,13 @@
 - [Official Website (English)](https://bit.ly/MCEMWebsite)
 - [Bug Tracker](https://github.com/Minecraft-EdisiMelayu/MCEM-BugTracker)
 - [Minecraft Malay Glossary](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi)
+- [Modrinth Organisation](https://bit.ly/MCEM-Modrinth)
+- [MCEM on Twitter](https://twitter.com/MC_EdisiMelayu)
+- [MCEM Discord Server](https://bit.ly/MCEM-Discord)
 
 ## Resource Packs
 - [Download Pages](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Resource-Pack-Download-Pages)
-- [Pairing Packs?](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM-%E2%80%90-Pairing-Packs)
+- [Pairing Packs](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM-%E2%80%90-Pairing-Packs)
 - JawiCraft Language Pack
   - [Installation](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-‐-Installation)
   - [Bugs](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-‐-Bugs)
