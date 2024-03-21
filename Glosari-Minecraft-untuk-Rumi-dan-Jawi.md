@@ -59,7 +59,7 @@ Lilac | Lilac | لايليک
 Peony | Peony | ڤيوني
 Poppy | Popi | ڤوڤي
 Shrub | Belukar | بلوکر
-TNT | TNT | ترينيتروتولوينا / تي.عين.تي
+TNT | TNT | ترينيتروتولوينا / **تي.عين.تي**
 Warped | Gila | ݢيلا
 Waterlog/Waterlogged<br />(example: Waterlogged Stairs) | Berair<br />(contoh: Tangga Berair) | براءير<br />(چونتوه: تڠݢ براءير)
 Armor | Zirah | زيره
