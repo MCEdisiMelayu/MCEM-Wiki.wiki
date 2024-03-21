@@ -12,7 +12,7 @@
 - [MCEM Discord Server](https://bit.ly/MCEM-Discord)
 
 ## Resource Packs
-- [Download Pages](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Resource-Pack-Download-Pages)
+- [Download Pages](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM---Download-Pages)
 - [Pairing Packs](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM-%E2%80%90-Pairing-Packs)
 - JawiCraft Language Pack
   - [Installation](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-‐-Installation)
