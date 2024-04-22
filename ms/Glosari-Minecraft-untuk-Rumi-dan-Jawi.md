@@ -5,6 +5,16 @@ Coming from the English wiki? [Use this link to go back when you're finished!](h
 
 ---
 
+> [Special Minecraft Terms / Istilah Khas Minecraft / ايستيله خاص ماءينکرف‌ت](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi#special-minecraft-terms--istilah-khas-minecraft--ايستيله-خاص-ماءينکرفت)
+
+> [General Loan Terms / Istilah Pinjaman Am / ايستيله ڤينجمن عام](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi#general-loan-terms--istilah-pinjaman-am--ايستيله-ڤينجمن-عام)
+
+> [General Technical Terms / Istilah Teknikal Am / ايستيله تيکنيکل عام](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi#general-technical-terms--istilah-teknikal-am--ايستيله-تيکنيکل-عام)
+
+> [Translation Requests / Permohonan Terjemahan / ڤرموهونن ترجمهن](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi#translation-requests--permohonan-terjemahan--ڤرموهونن-ترجمهن)
+
+---
+
 ## Special Minecraft Terms / Istilah Khas Minecraft / ايستيله خاص ماءينکرف‌ت
 
 Source term (English) <br /> Istilah sumber (bahasa Inggeris) <br /> ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script) <br /> Istilah sumber (tulisan Rumi) <br /> ايستيله سومبر (توليسن رومي) | Target term (Jawi script) <br /> Istilah sasar (tulisan Jawi) <br /> ايستيله ساسر (توليسن جاوي)
