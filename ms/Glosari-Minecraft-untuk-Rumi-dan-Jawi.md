@@ -10,11 +10,13 @@ Coming from the English wiki? [Use this link to go back when you're finished!](h
 Source term (English) <br /> Istilah sumber (bahasa Inggeris) <br /> ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script) <br /> Istilah sumber (tulisan Rumi) <br /> ايستيله سومبر (توليسن رومي) | Target term (Jawi script) <br /> Istilah sasar (tulisan Jawi) <br /> ايستيله ساسر (توليسن جاوي)
 :--: | :--: | :--:
 Minecraft | Minecraft | ماءينکرف‌ت
+Minecraft: Dungeons | Minecraft: Dungeons | ماءينکرف‌ت: دنجن‌س
+Minecraft: Education | Minecraft: Education | ماءينکرف‌ت: ايدوکيشن |
+Minecraft: Legends | Minecraft: Legends | ماءينکرف‌ت: ليجن‌س |
 Mojang | Mojang | موجڠ
 Java Edition | Edisi Java | ايديسي جاۏا
 Bedrock Edition | Edisi Bedrock | ايديسي بيدروک
-Minecraft: Dungeons | Minecraft: Dungeons | ماءينکرف‌ت: دنجن‌س
-Minecraft: Education | Minecraft: Education | ماءينکرف‌ت: ايدوکيشن |
+Minecoin | Minecoin | ماءينکوين |
 Realm / Realms | Realm / Realms | ريل‌م / ريل‌م‌س
 Overworld | Permukaan | ڤرموکاءن
 Nether | Nether | نيذر
@@ -127,6 +129,7 @@ Blocks (Proper Noun) | Blocks | بلوک‌س
 Crowdin | Crowdin | کراءودين
 CurseForge | CurseForge | کرس‌فورج
 JavaScript | JavaScript | جاۏاسکريڤ‌ت
+Microsoft | Microsoft | ماءيکروسوف‌ت
 Modrinth | Modrinth | مودرين‌ث
 PlanetMinecraft | PlanetMinecraft | ڤلينيت‌ماءينکرف‌ت
 Python (Proper Noun) | Python | ڤاءيثن
@@ -137,8 +140,6 @@ Twitch (Proper Noun) | Twitch | تويچ
 Source term (English)<br />Istilah sumber (bahasa Inggeris)<br />ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script)<br />Istilah sumber (tulisan Rumi)<br />ايستيله سومبر (توليسن رومي) | Target term (Jawi script) <br /> Istilah sasar (tulisan Jawi) <br /> ايستيله ساسر (توليسن جاوي)
 :--: | :--: | :--: | 
 Mash-up Pack |  |  |
-Minecoin | Minecoin |  |
-Minecraft: Legends | Minecraft: Legends |  |
 Gametest | |  |
 Yaw |  |  |
 Pitch |  |  |
