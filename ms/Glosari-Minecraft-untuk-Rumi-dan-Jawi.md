@@ -139,7 +139,7 @@ Blocks (Proper Noun) | Blocks | بلوک‌س
 Crowdin | Crowdin | کراءودين
 CurseForge | CurseForge | کرس‌فورج
 JavaScript | JavaScript | جاۏاسکريڤ‌ت
-Microsoft | Microsoft | ماءيکروسوف‌ت
+Microsoft | Microsoft | مايکروسوف‌ت
 Modrinth | Modrinth | مودرين‌ث
 PlanetMinecraft | PlanetMinecraft | ڤلينيت‌ماءينکرف‌ت
 Python (Proper Noun) | Python | ڤاءيثن
