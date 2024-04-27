@@ -2,6 +2,9 @@ Datang dari wiki Bahasa Melayu? [Gunakan pautan ini untuk kembali apabila anda s
 
 # Senjata + Busana Melayu Pack - CIT Item Table
 
+<font size="3"><br/>To change the item, rename the weapon/armor of your choice in an anvil based on the following table<br/>Untuk mengubah itemnya, namakan semula senjata/zirah pilihan anda menggunakan andas mengikut jadual berikut</font>
+
+
 | Item | Replace? | In-game<br />Item<br />Icon | English<br />Name | Rumi<br />Name | Jawi Name  | Notes |
 | :---: | :---: | :---: | :---: | :---: | :---: | :--: |
 | Wooden Keris | Wooden Sword | ![wooden_sword](https://github.com/Minecraft-EdisiMelayu/MCEM-BugTracker/assets/77572972/20e4a907-97e3-43db-87b6-a949dc978b24) | `Wooden Keris` | `Keris Kayu` | `کريس کايو` |    |
