@@ -5,15 +5,28 @@ Coming from the English wiki? [Use this link to go back when you're finished!](h
 
 ---
 
+> [Special Minecraft Terms / Istilah Khas Minecraft / ايستيله خاص ماءينکرف‌ت](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi#special-minecraft-terms--istilah-khas-minecraft--ايستيله-خاص-ماءينکرفت)
+
+> [General Loan Terms / Istilah Pinjaman Am / ايستيله ڤينجمن عام](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi#general-loan-terms--istilah-pinjaman-am--ايستيله-ڤينجمن-عام)
+
+> [General Technical Terms / Istilah Teknikal Am / ايستيله تيکنيکل عام](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi#general-technical-terms--istilah-teknikal-am--ايستيله-تيکنيکل-عام)
+
+> [Translation Requests / Permohonan Terjemahan / ڤرموهونن ترجمهن](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Glosari-Minecraft-untuk-Rumi-dan-Jawi#translation-requests--permohonan-terjemahan--ڤرموهونن-ترجمهن)
+
+---
+
 ## Special Minecraft Terms / Istilah Khas Minecraft / ايستيله خاص ماءينکرف‌ت
 
 Source term (English) <br /> Istilah sumber (bahasa Inggeris) <br /> ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script) <br /> Istilah sumber (tulisan Rumi) <br /> ايستيله سومبر (توليسن رومي) | Target term (Jawi script) <br /> Istilah sasar (tulisan Jawi) <br /> ايستيله ساسر (توليسن جاوي)
 :--: | :--: | :--:
 Minecraft | Minecraft | ماءينکرف‌ت
+Minecraft: Dungeons | Minecraft: Dungeons | ماءينکرف‌ت: دنجن‌س
+Minecraft: Education | Minecraft: Education | ماءينکرف‌ت: ايدوکيشن |
+Minecraft: Legends | Minecraft: Legends | ماءينکرف‌ت: ليجن‌س |
 Mojang | Mojang | موجڠ
 Java Edition | Edisi Java | ايديسي جاۏا
 Bedrock Edition | Edisi Bedrock | ايديسي بيدروک
-Minecraft: Dungeons | Minecraft: Dungeons | ماءينکرف‌ت: دنجن‌س
+Minecoin | Minecoin | ماءينکوين |
 Realm / Realms | Realm / Realms | ريل‌م / ريل‌م‌س
 Overworld | Permukaan | ڤرموکاءن
 Nether | Nether | نيذر
@@ -59,9 +72,10 @@ Lilac | Lilac | لايليک
 Peony | Peony | ڤيوني
 Poppy | Popi | ڤوڤي
 Shrub | Belukar | بلوکر
-TNT | TNT | ترينيتروتولوينا / **تي.عين.تي**
+TNT | TNT | ~~ترينيتروتولوينا~~ / **تي.عين.تي**
 Warped | Gila | ݢيلا
 Waterlog/Waterlogged<br />(example: Waterlogged Stairs) | Berair<br />(contoh: Tangga Berair) | براءير<br />(چونتوه: تڠݢ براءير)
+%s Double Slab | Papak Ganda %s | ڤاڤق ݢندا %s |
 Armor | Zirah | زيره
 Armor Trims | Hiasan Zirah | هياسن زيره
 Helmet | Ketopong | کتوڤوڠ
@@ -101,6 +115,7 @@ Antialiasing | Antipengaliasan | انتيڤڠألياسن
 Boolean | Boolean | بوليئن
 Cascading | Melata | ملات
 Code Builder | Pembina Kod | ڤمبينا کود
+Cull | Sorok | سوروق |
 Debug | Antipepijat | انتيڤڤيجت
 Debug | Nyahpepijat | ڽهڤڤيجت
 Exponent | Eksponen | ايکسڤونن
@@ -124,6 +139,7 @@ Blocks (Proper Noun) | Blocks | بلوک‌س
 Crowdin | Crowdin | کراءودين
 CurseForge | CurseForge | کرس‌فورج
 JavaScript | JavaScript | جاۏاسکريڤ‌ت
+Microsoft | Microsoft | مايکروسوف‌ت
 Modrinth | Modrinth | مودرين‌ث
 PlanetMinecraft | PlanetMinecraft | ڤلينيت‌ماءينکرف‌ت
 Python (Proper Noun) | Python | ڤاءيثن
@@ -134,12 +150,7 @@ Twitch (Proper Noun) | Twitch | تويچ
 Source term (English)<br />Istilah sumber (bahasa Inggeris)<br />ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script)<br />Istilah sumber (tulisan Rumi)<br />ايستيله سومبر (توليسن رومي) | Target term (Jawi script) <br /> Istilah sasar (tulisan Jawi) <br /> ايستيله ساسر (توليسن جاوي)
 :--: | :--: | :--: | 
 Mash-up Pack |  |  |
-Minecoin | Minecoin |  |
-%s Double Slab | |  |
-Minecraft: Education | Minecraft: Education |  |
-Minecraft: Legends | Minecraft: Legends |  |
 Gametest | |  |
-Culling |  |  |
 Yaw |  |  |
 Pitch |  |  |
 Waypoint |  |  | 
