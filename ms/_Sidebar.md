@@ -22,6 +22,8 @@
   - [Pemasangan](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Pek-Bahasa-BetterMalay-%E2%80%90-Pemasangan)
 - Busana Melayu
   - [Masalah yang Diketahui](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Busana-Melayu---Masalah-yang-Diketahui)
+- Senjata + Busana Melayu CIT Pack
+  - [Jadual Item](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Senjata---Busana-Melayu-CIT-Pack-‐-Item-Table)
 
 ## Log Perubahan
 - [JawiCraft Language Pack](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Pek-Bahasa-JawiCraft-%E2%80%90-Log-Perubahan)

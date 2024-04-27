@@ -22,6 +22,8 @@
   - [Installation](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/BetterMalay-Language-Pack-‐-Installation)
 - Busana Melayu
   - [Known Problems](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Busana-Melayu---Known-Problems)
+- Senjata + Busana Melayu CIT Pack
+  - [Item Table](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Senjata---Busana-Melayu-CIT-Pack-‐-Item-Table)
 
 ## Changelog
 - [JawiCraft Language Pack](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/JawiCraft-Language-Pack-‐-Changelog)
