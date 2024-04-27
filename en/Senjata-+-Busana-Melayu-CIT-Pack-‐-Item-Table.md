@@ -1,6 +1,6 @@
 Datang dari wiki Bahasa Melayu? [Gunakan pautan ini untuk kembali apabila anda selesai!](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Kandungan)
 
-# Senjata + Busana Melayu Pack - CIT Item Table
+# Senjata + Busana Melayu CIT Pack - CIT Item Table
 
 <font size="3"><br/>To change the item, rename the weapon/armor of your choice in an anvil based on the following table<br/>Untuk mengubah itemnya, namakan semula senjata/zirah pilihan anda menggunakan andas mengikut jadual berikut</font>
 
