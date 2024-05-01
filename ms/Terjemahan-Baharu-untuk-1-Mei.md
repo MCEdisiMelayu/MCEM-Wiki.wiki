@@ -22,5 +22,5 @@
 | Acquire Hardware | Advancement | Peroleh Perkakasan | Perkakasan Diperoleh | ڤروليه ڤرکاکسن | ڤرکاکسن دڤروليه | 2
 
 ### Nota
-1 = [MCEM-BugTracker Issue #4](https://github.com/Minecraft-EdisiMelayu/MCEM-BugTracker/issues/4)
+1 = [MCEM-BugTracker Issue #4](https://github.com/Minecraft-EdisiMelayu/MCEM-BugTracker/issues/4)<br/>
 2 = Dicadangkan oleh Ahmad Ali Karim setelah sedikit perbincangan mengenai penterjemahan nama advancement<br/>Suggested by Ahmad Ali Karim after a small talk about translating advancement names
