@@ -20,6 +20,7 @@
   - [Archive](https://github.com/Minecraft-EdisiMelayu/Arkib-JawiCraft)
 - BetterMalay Language Pack
   - [Installation](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/BetterMalay-Language-Pack-‐-Installation)
+- [JawiCraft+BetterMalay New Translation Revision](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Terjemahan-Baharu-untuk-1-Mei)
 - Busana Melayu
   - [Known Problems](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Busana-Melayu---Known-Problems)
 - Senjata + Busana Melayu CIT Pack
