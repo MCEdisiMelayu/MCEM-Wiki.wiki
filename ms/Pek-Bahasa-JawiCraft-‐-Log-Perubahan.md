@@ -6,7 +6,7 @@
  - Ini dilakukan untuk memudahkan proses pengemaskinian pada masa hadapan, terutamanya apabila mengira pek pra-1.13
  - Apabila memuatkan pek dalam versi 1.13-1.18, abaikan amaran yang diberikan, kerana ia sepatutnya tetap boleh digunakan
 - Banyak terjemahan yang dikemas kini, yang boleh dilihat sepenuhnya [di sini](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Terjemahan-Baharu-untuk-1-Mei)
-- Diperbaiki beberapa terjemahan Jawi (dan Rumi) yang tidak mencapai 1.20.5 dalam masa
+- Diperbaiki beberapa terjemahan Jawi (dan Rumi) yang tidak sempat ditambahkan ke dalam 1.20.5
 - Dibawa beberapa pembaikan terjemahan daripada BetterMalay untuk terjemahan Rumi
  - Untuk mendapatkan pengalaman sepenuhnya semua perubahan dan pembaikan pada terjemahan Rumi, muat turun pek penuh dan gunakannya di bawah pek JawiCraft dalam senarai pek sumber (atau ke atas jika anda tidak mahu menggunakan teks percikan Jawi)
 - Diperbaiki beberapa kesilapan ejaan dalam terjemahan
