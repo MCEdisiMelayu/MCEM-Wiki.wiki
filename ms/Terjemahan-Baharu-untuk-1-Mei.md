@@ -1,3 +1,5 @@
+Coming from the English wiki? [Use this link to go back when you're finished!](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Content)
+
 # Updated Translations for JawiCraft v1.10 and BetterMalay v1.1
 ## All suggested by either me (NuruddinPlays) or Ahmad Ali Karim
 
