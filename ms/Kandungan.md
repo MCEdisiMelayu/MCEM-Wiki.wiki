@@ -3,7 +3,7 @@
         width="600" 
         style="display: block; margin: 0 auto" />
 </p>
-<h3 align="center"> Wiki Minecraft: Edisi Melayu Rasmi
+<h3 align="center"> Wiki Rasmi Minecraft: Edisi Melayu
 
 # [Kandungan]
 ## Umum
