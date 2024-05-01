@@ -1,7 +1,7 @@
-# JawiCraft Language Pack - v1.9
+# JawiCraft Language Pack - v1.10
 <a href="https://modrinth.com/resourcepack/jawicraft-language-pack/"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png"></a>
 
-# BetterMalay Language Pack - v1.0
+# BetterMalay Language Pack - v1.1
 <a href="https://modrinth.com/resourcepack/bettermalay-language-pack/"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png"></a>
 
 # Senjata Melayu - v1.2
@@ -15,6 +15,9 @@
 
 # Busana Melayu (Bedrock) - v1.0
 <a href="https://www.planetminecraft.com/texture-pack/busana-melayu-bedrock-port"><img src="https://github.com/blryface/blurrybadges/blob/main/badges/64h/Avaliable%20On%20PMC.png?raw=true"></a>
+
+# Senjata + Busana Melayu - CIT Edition - Release 1
+<a href="https://modrinth.com/resourcepack/senjata-busana-melayu-cit"><img src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_64h.png"></a>
 
 # CurseForge Links - Discontinued; use Modrinth Links for future updates
 ## JawiCraft Language Pack

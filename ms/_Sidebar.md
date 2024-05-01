@@ -20,7 +20,6 @@
   - [Arkib](https://github.com/Minecraft-EdisiMelayu/Arkib-JawiCraft)
 - BetterMalay Language Pack
   - [Pemasangan](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Pek-Bahasa-BetterMalay-%E2%80%90-Pemasangan)
-- [Revision Terjemahan Baharu untuk JawiCraft+BetterMalay](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Terjemahan-Baharu-untuk-1-Mei)
 - Busana Melayu
   - [Masalah yang Diketahui](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Busana-Melayu---Masalah-yang-Diketahui)
 - Senjata + Busana Melayu CIT Pack
@@ -31,6 +30,7 @@
 - [BetterMalay Language Pack](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Pek-Bahasa-BetterMalay-%E2%80%90-Log-Perubahan)
 - [Senjata Melayu](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Senjata-Melayu-%E2%80%90-Log-Perubahan)
 - [Busana Melayu](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Busana-Melayu---Log-Perubahan)
+- [Senjata+Busana Melayu - CIT Edition](https://modrinth.com/resourcepack/senjata-busana-melayu-cit/changelog)
 
 ## [Penghargaan](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM-%E2%80%90-Penghargaan)
 

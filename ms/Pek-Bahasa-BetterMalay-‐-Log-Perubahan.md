@@ -1,3 +1,18 @@
+# v1.1 (1/5/2024) [1.6 - 1.20]
+- Terbitan pertama bagi tahun 2024!
+- Penyenaraian versi untuk versi Minecraft berikut telah dipermudahkan; seiring dengan pemudahan yang berlaku dengan projek JawiCraft
+ - Pek 1.6 & 1.7-1.8 telah digabungkan menjadi pek **1.6-1.8**; pek 1.13-1.14, 1.15-1.16 dan 1.17-1.19 semuanya telah digabungkan menjadi satu pek **1.13-1.19** tunggal
+   - Ikon pek sumber telah dikemas kini untuk pek 1.13-1.19, dengan penampilan kameo daripada EmpAhmadK, yang banyak membantu semasa pembangunan JawiCraft!
+ - Ini dilakukan untuk memudahkan proses pengemaskinian pada masa hadapan, terutamanya apabila mengira pek pra-1.13
+ - Apabila memuatkan pek dalam versi 1.13-1.18, abaikan amaran yang diberikan, kerana ia sepatutnya tetap boleh digunakan
+- Banyak terjemahan yang dikemas kini, yang boleh dilihat sepenuhnya [di sini](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Terjemahan-Baharu-untuk-1-Mei)
+- Diperbaiki beberapa terjemahan Rumi (dan Jawi) yang tidak dapat masuk ke dalam 1.20.5
+- Dibawa beberapa terjemahan dan pembaikan Hamzah Tiga Suku daripada JawiCraft untuk terjemahan Jawi (1.19+ sahaja)
+ - Untuk mendapatkan pengalaman Jawi sepenuhnya dalam versi sebelum 1.19, muat turun pek penuh dan gunakannya di atas pek BetterMalay dalam senarai pek sumber (atau di bawah jika anda tidak mahu menggunakan teks percikan Jawi)
+- Diperbaiki beberapa kesilapan ejaan dalam terjemahan
+
+---
+
 # v1.0 (15/12/2023) [1.6 - 1.20]
   - Terbitan Pertama!
   - Terjemahan versi 1.13+ adalah berdasarkan terjemahan versi 1.20.x

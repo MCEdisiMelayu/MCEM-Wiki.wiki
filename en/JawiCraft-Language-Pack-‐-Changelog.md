@@ -1,3 +1,18 @@
+# v1.10 (1/5/2024) [1.7 - 1.20]
+- First release of 2024!
+- Version listing for the following Minecraft versions is heavily simplified
+  - The 1.13-1.14, 1.15-1.16, 1.17-1.18 and 1.19 packs all have been merged into a single **1.13-1.19** pack
+    - The resource pack icon has been updated for the 1.13-1.19 pack, with a cameo appearance from EmpAhmadK, who helped a ton during early development of JawiCraft!
+  - This is done to make the updating process in the future easier, especially when counting the pre-1.13 packs
+  - When loading up the pack in versions 1.13-1.18, ignore the warning given, as it should've worked regardless
+- Updated lots of translations, which can be seen in full [here](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Terjemahan-Baharu-untuk-1-Mei)
+- Fixed some Jawi (and Rumi) translations that didn't make it into 1.20.5 in time
+- Ported some translation fixes from BetterMalay for the Rumi translations
+  - To fully experience all the changes and fixes to the Rumi translation, download the full pack and apply it below the JawiCraft pack in the resource pack list (or above if you don't want to use the Jawi splash texts)
+- Fixed a few typos in the translation
+
+---
+
 # v1.9 (15/12/2023) [1.7 - 1.20]
 - Initial Modrinth release!
 - Changed the language code from `ms_arab_my` to `zlm_arab`, so it would be cross-compatible between versions before and after 1.19

@@ -10,14 +10,19 @@
    - Sekarang bagi sesiapa sahaja yang ingin menggunakan pek ini dalam versi seperti 1.8 atau 1.12, teruskan! Ia sepatutnya berfungsi seperti yang dimaksudkan sekarang! (harap-harap)
 - [Pra-1.13] Menambah sokongan untuk terjemahan Jawi (melalui Pek Bahasa JawiCraft)
 
+---
+
 # v1.1.1 Hotfix (16/1/2023) [Bedrock Only]
 - Memperbaiki ralat dalam UUID pek
+
+---
 
 # v1.1 (5/1/2023) [Java 1.7-1.19 & Bedrock]
 - Menukar nama pek kepada Senjata Melayu
 - Ditambah parang, yang menggantikan kapak (axe)
 - Penghargaan dikemas kini sedikit, untuk menambah penghargaan untuk idea parang
 
+---
 
 # v1.0 (2/9/2022) [Java 1.7-1.19 & Bedrock]
 - Terbitan pertama
