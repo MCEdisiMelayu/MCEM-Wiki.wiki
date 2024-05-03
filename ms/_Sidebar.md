@@ -1,5 +1,5 @@
 ![](https://imgur.com/0HxIaqK.png)
-<h3 align="center"> Wiki Minecraft: Edisi Melayu Rasmi
+<h3 align="center"> Wiki Rasmi Minecraft: Edisi Melayu
 
 # [Kandungan]
 ## [Laman Utama](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Kandungan)
