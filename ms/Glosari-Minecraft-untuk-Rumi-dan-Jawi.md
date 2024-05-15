@@ -67,6 +67,7 @@ Basalt | Basalt | باسل‌ت
 Birch | Birch | برچ
 Bundle | Guni | ݢوني
 Cornflower | Cornflower | کورنفلاور
+Crimson | Kirmizi | کيرميزي
 Jigsaw | Suai-Jodoh | سواي-جودوه
 Lilac | Lilac | لايليک
 Peony | Peony | ڤيوني
