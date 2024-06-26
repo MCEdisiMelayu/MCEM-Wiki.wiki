@@ -101,7 +101,8 @@ Hardcore | Tegar | تݢر
 HYPERSPEED!!! | HIPERLAJU!!! | هيڤرلاجو!!!
 Lesson | Pelajaran | ڤلاجرن
 Marketplace | Pasar | ڤاسر
-Ok | OK | اوکي
+Mash-up Pack | Pek Campuran | ڤيک چمڤورن |
+Ok | Ok | اوکي
 \*yawn\* | \*kuap\* | \*کواڤ\*
 
 ---
@@ -133,9 +134,10 @@ Output | Output | اءوتڤوت
 Overlay | Lembaran Atas | لمبرن اتس
 Overlay | Tindanan | تيندنن
 Parameter | Parameter | ڤاراميتر
+Pitch | Anggul | اڠݢول |
 Shader | Pembayang | ڤمبايڠ
 Tick | Detik | دتيق
-Unicode | Unikod | اونيکود
+Yaw | Rewang | ريواڠ |
 Blocks (Proper Noun) | Blocks | بلوک‌س
 Crowdin | Crowdin | کراءودين
 CurseForge | CurseForge | کرس‌فورج
@@ -145,13 +147,11 @@ Modrinth | Modrinth | مودرين‌ث
 PlanetMinecraft | PlanetMinecraft | ڤلينيت‌ماءينکرف‌ت
 Python (Proper Noun) | Python | ڤاءيثن
 Twitch (Proper Noun) | Twitch | تويچ
+Unicode | Unikod | اونيکود
 
 ## Translation Requests / Permohonan Terjemahan / ڤرموهونن ترجمهن
 
 Source term (English)<br />Istilah sumber (bahasa Inggeris)<br />ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script)<br />Istilah sumber (tulisan Rumi)<br />ايستيله سومبر (توليسن رومي) | Target term (Jawi script) <br /> Istilah sasar (tulisan Jawi) <br /> ايستيله ساسر (توليسن جاوي)
 :--: | :--: | :--: | 
-Mash-up Pack |  |  |
-Gametest | |  |
-Yaw |  |  |
-Pitch |  |  |
+Gametest |  |  |
 Waypoint |  |  | 
