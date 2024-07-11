@@ -23,11 +23,11 @@ Minecraft | Minecraft | ماءينکرف‌ت
 Minecraft: Dungeons | Minecraft: Dungeons | ماءينکرف‌ت: دنجن‌س
 Minecraft: Education | Minecraft: Education | ماءينکرف‌ت: ايدوکيشن |
 Minecraft: Legends | Minecraft: Legends | ماءينکرف‌ت: ليجن‌س |
-Mojang | Mojang | موجڠ
 Java Edition | Edisi Java | ايديسي جاۏا
 Bedrock Edition | Edisi Bedrock | ايديسي بيدروک
+Mojang | Mojang | موجڠ
 Minecoin | Minecoin | ماءينکوين |
-Realm / Realms | Realm / Realms | ريل‌م / ريل‌م‌س
+Realm<br/>Realms | Realm<br/>Realms | ريل‌م<br/>ريل‌م‌س
 Overworld | Permukaan | ڤرموکاءن
 Nether | Nether | نيذر
 End | End | ءين‌د
@@ -73,7 +73,7 @@ Lilac | Lilac | لايليک
 Peony | Peony | ڤيوني
 Poppy | Popi | ڤوڤي
 Shrub | Belukar | بلوکر
-TNT | TNT | ~~ترينيتروتولوينا~~ / **تي.عين.تي**
+TNT | TNT | ~~ترينيتروتولوينا~~<br/>**تي.عين.تي**
 Warped | Gila | ݢيلا
 Waterlog/Waterlogged<br />(example: Waterlogged Stairs) | Berair<br />(contoh: Tangga Berair) | براءير<br />(چونتوه: تڠݢ براءير)
 %s Double Slab | Papak Ganda %s | ڤاڤق ݢندا %s |
@@ -131,12 +131,12 @@ Mipmap | Mipmap | ميڤمڤ
 Occlusion | Oklusi | اوكلوسي
 Offset | Ofset | اوفسيت
 Output | Output | اءوتڤوت
-Overlay | Lembaran Atas | لمبرن اتس
-Overlay | Tindanan | تيندنن
+Overlay | Lembaran Atas<br/>Tindanan | لمبرن اتس<br/>تيندنن
 Parameter | Parameter | ڤاراميتر
 Pitch | Anggul | اڠݢول |
 Shader | Pembayang | ڤمبايڠ
 Tick | Detik | دتيق
+Waypoint | Titik Laluan | تيتيق لالوان | 
 Yaw | Rewang | ريواڠ |
 Blocks (Proper Noun) | Blocks | بلوک‌س
 Crowdin | Crowdin | کراءودين
@@ -154,4 +154,3 @@ Unicode | Unikod | اونيکود
 Source term (English)<br />Istilah sumber (bahasa Inggeris)<br />ايستيله سومبر (بهاس ايڠݢريس) | Source term (Rumi script)<br />Istilah sumber (tulisan Rumi)<br />ايستيله سومبر (توليسن رومي) | Target term (Jawi script) <br /> Istilah sasar (tulisan Jawi) <br /> ايستيله ساسر (توليسن جاوي)
 :--: | :--: | :--: | 
 Gametest |  |  |
-Waypoint |  |  | 
