@@ -16,7 +16,7 @@
 
 ## Pek Sumber
 - [Pautan Muat Turun](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Pautan-Muat-Turun-Pek)
-- [Penggandingkan Pek](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM-%E2%80%90-Menggandingkan-Pek)
+- [Penggandingan Pek](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/MCEM-%E2%80%90-Menggandingkan-Pek)
 - JawiCraft Language Pack
   - [Pemasangan](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Pek-Bahasa-JawiCraft-%E2%80%90-Pemasangan)
   - [Pepijat](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Pek-Bahasa-JawiCraft-%E2%80%90-Pepijat)
