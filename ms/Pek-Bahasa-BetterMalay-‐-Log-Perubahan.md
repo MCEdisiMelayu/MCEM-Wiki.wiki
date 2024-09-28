@@ -1,3 +1,11 @@
+# v1.2 (31/8/2024) [1.6 - 1.21]
+ - Banyak ralat dalam fail bahasa telah diperbaiki, yang bermaksud bahawa fail-fail harus seharusnya telah berfungsi semula
+ - Pek telah dikemas kini untuk menyokong 1.21
+ - Ikon pek untuk 1.20.x-1.21.x telah dikemas kini untuk mencerminkan kemas kini 1.21, dengan beberapa aspek kemas kini 1.20 masih terlihat
+ - Beberapa teks tampilan telah dikemas kini
+
+---
+
 # v1.1 (1/5/2024) [1.6 - 1.20]
 - Terbitan pertama bagi tahun 2024!
 - Penyenaraian versi untuk versi Minecraft berikut telah dipermudahkan; seiring dengan pemudahan yang berlaku dengan projek JawiCraft

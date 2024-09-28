@@ -1,3 +1,9 @@
+# v1.3 (31/8/2024) [Java 1.7 - 1.21 & Bedrock]
+- Changed the keris texture to the new one, thanks to flurrry for the base texture
+- Changed the machete texture to remove the gold patches on the handles
+- Updated the pack icon
+- Updated the credits file
+
 # v1.2 (15/12/2023) [Java 1.7-1.20]
 - Initial Modrinth release!
 - Added 1.20 support

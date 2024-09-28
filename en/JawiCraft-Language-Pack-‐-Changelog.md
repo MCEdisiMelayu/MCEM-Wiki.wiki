@@ -1,3 +1,11 @@
+# v1.11 (31/8/2024) [1.7 - 1.21]
+- Fixed many errors in the language files, which means that the files should work now!
+- Updated the pack to support 1.21
+- Updated the pack icon for 1.20.x-1.21.x to reflect the 1.21 update, with some aspects of the 1.20 update still intact
+- Updated some splash texts
+
+---
+
 # v1.10 (1/5/2024) [1.7 - 1.20]
 - First release of 2024!
 - Version listing for the following Minecraft versions is heavily simplified

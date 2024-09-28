@@ -1,3 +1,11 @@
+# v1.3 (31/8/2024) [Java 1.7 - 1.21 & Bedrock]
+ - Tekstur keris telah diperbaharui, terima kasih kepada flurrry untuk tekstur asas
+ - Tekstur parang telah diubah untuk mengeluarkan tompokan emas pada pemegang
+ - Ikon pek telah dikemas kini
+ - Fail penghargaan telah dikepas kini
+
+---
+
 # v1.2 (15/12/2023) [Java 1.7-1.20]
 [Log perubahan asal dalam bahasa Inggeris ada di sini](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Senjata-Melayu-‐-Changelog)
 - Terbitan Modrinth pertama!

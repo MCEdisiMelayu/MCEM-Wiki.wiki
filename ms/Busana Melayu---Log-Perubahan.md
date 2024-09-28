@@ -1,3 +1,27 @@
+# v1.5.1 (16/9/2024)
+ - Pek telah diport ke pack format 37 (24w36a dan ke atas)
+   - Direktori untuk tekstur model zirah telah diubah sepenuhnya dalam versi ini
+
+---
+
+# Bedrock Port v1.1 (31/8/2024)
+ - Tekstur tengkolok berlian diubah untuk menjadikan peralihan antara berlian dan netherit lebih "seamless"
+ - Varian busana Melayu wanita telah ditambah (tersedia untuk dimuat turun secara berasingan di laman PlanetMinecraft)
+ - Fail penghargaan telah ditambah ke dalam fail zip
+ - Ikon pek telah dikemas kini
+
+---
+
+v1.5 (31/8/2024)
+ - Tekstur tengkolok berlian diubah untuk menjadikan peralihan antara berlian dan netherit lebih "seamless"
+ - Varian busana Melayu wanita ditambah (di bawah jenis Busana (P) dalam jadual item)
+   - Ini serasi dengan pelaksanaan pek Senjata+Busana Melayu CIT Pack
+   - Versi berasingan yang mengandungi hanya varian busana wanita tersedia sebagai fail tambahan di Modrinth
+ - Fail penghargaan telah ditambah ke dalam fail zip
+ - Ikon pek telah dikemas kini
+
+---
+
 # v1.4 (15/12/2023) [Java 1.7-1.20] [NuruddinPlays]
 - Terbitan Modrinth pertama!
 - Ditambah sokongan untuk terjemahan Jawi (dalam permainan dan dengan pek bahasa JawiCraft) untuk semua versi
