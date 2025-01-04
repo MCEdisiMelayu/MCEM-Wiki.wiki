@@ -1,6 +1,6 @@
 ![](https://imgur.com/0HxIaqK.png)
 <h3 align="center"> Wiki Rasmi Minecraft: Edisi Melayu
-<h3 align="center"> Versi GitHub Wiki untuk wiki ini sudah tidak lagi digunakan, untuk kegunaan akan datang, gunakan [versi GitBook](https://mcedisimelayu.gitbook.io/wiki)
+<h3 align="center"> Versi GitHub Wiki untuk wiki ini sudah tidak lagi digunakan, untuk kegunaan akan datang, gunakan <a href="https://mcedisimelayu.gitbook.io/wiki" target="_blank">versi GitBook</a>
 
 # [Kandungan]
 ## [Laman Utama](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Kandungan)
