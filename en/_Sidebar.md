@@ -1,5 +1,6 @@
 ![](https://imgur.com/0HxIaqK.png)
 <h3 align="center"> The Official Minecraft: Edisi Melayu Wiki
+<h3 align="center"> The GitHub Wiki version of this wiki is now discontinued, for future uses, use [the GitBook version](https://mcedisimelayu.gitbook.io/wiki)
 
 # [Content]
 ## [Home](https://github.com/Minecraft-EdisiMelayu/MCEM-Wiki/wiki/Content)
